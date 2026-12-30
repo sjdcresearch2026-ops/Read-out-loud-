@@ -6,11 +6,12 @@ Unzip this folder, keep all the files together, and open index.html in Chrome or
 
 INSTALL IT ON A PHONE OR COMPUTER (works offline afterwards)
 It needs a web address once, to install from. GitHub Pages is free for a public repository.
-1. Sign in at github.com and create a public repository, for example "read-aloud".
-2. Choose "Add file", then "Upload files". Upload every file in this folder (not the folder itself), and commit.
-3. In the repository open Settings, then Pages. Under "Build and deployment", choose "Deploy from a branch", pick the "main" branch and "/ (root)", and save.
-4. After a few minutes, open the address shown there in Chrome on your phone.
-5. In Chrome's menu choose "Add to Home screen" or "Install app". Keep it open online for a minute the first time. After that it opens offline.
+1. Sign in at github.com and create a public repository, for example "sri".
+2. Open Settings, then Pages. Under "Source" choose "GitHub Actions".
+3. In the Code tab choose "Add file", then "Upload files". Upload "Read-aloud app.zip" and commit.
+4. Choose "Add file", then "Create new file". Name it .github/workflows/main.yml, paste in the contents of main.yml, and commit.
+5. When the Actions tab shows a green tick, open https://YOUR-USERNAME.github.io/sri/ in Chrome on your phone.
+6. In Chrome's menu choose "Add to Home screen" or "Install app". Keep it open online for a minute the first time. After that it opens offline.
 The address is public, but it holds only the empty app. Your papers and name stay on your own device.
 
 LISTENING READER
